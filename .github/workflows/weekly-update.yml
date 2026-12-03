@@ -2,9 +2,8 @@ name: Weekly Database Update
 
 on:
   schedule:
-    # Tuesdays at 09:00 UTC — the morning after msai.ms's common Monday publish.
-    # Publish day has been irregular; move to '0 9 * * 2,5' if it stays noisy.
-    - cron: '0 9 * * 2'
+    # Fridays 06:00 Sydney (AEDT); 07:00 during AEST
+    - cron: '0 19 * * 4'
   workflow_dispatch:
     inputs:
       mode:
